@@ -24,11 +24,3 @@ title: Publications
 2.	Goodman, M. C., Barnes, C., McHuron, E., **Patrone, W.**, Sulc, A., Reum, J. C. P., Haltuch, M. A., Cheng, W., Ortiz, I., Kearney, K., Kristiansen, T., Hermann, A., Ciannelli, L., Hollowed, A. B., & Holsman, K. Evaluating approaches for tracking ecoregions and ecotones through time. In review at Ecography
 
 </section>
-
-<section class="listing" markdown="1">
-
-## In Preparation
-1.	**Patrone, W.**, Wang, T., de Barros, M., Rothman, B., Whalen, C., Comisso, G., Yeabsley, J., Durkin, K., Randrup, K., Hong, L., Thom, M., Nel, R., Shorna, S., Triviño, T., Bengtsson, Z., Rand., Z., Baker, M., & Hilborn, R. (2026) Global Trends In Marine Biodiversity Across All Taxa
-2.	**Patrone, W.**, & Punt, A.E. (2026) Calculating Multispecies Bioeconomic Target Reference Points for Groundfish of the US West Coast
-
-</section>
