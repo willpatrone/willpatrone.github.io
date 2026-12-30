@@ -6,7 +6,7 @@ title: Publications
 
 ## Published Manuscripts
 1. **Patrone, W.**, & Punt, A. E. (2026). Identifying and classifying métiers for the US West Coast groundfish fishery. [Fisheries Research, 300, 107802](https://doi.org/10.1016/j.fishres.2026.107802).
-2. Siders, Z.A., Trotta, L.B., **Patrone, W.**, Caltabellotta, F.P., Loesser, K.B., and Baiser, B. (2024), Predicting time-at-depth weighted biodiversity patterns for sharks of the North Pacific. [Ecography e07249](doi.org/10.1111/ecog.07249).
+2. Siders, Z.A., Trotta, L.B., **Patrone, W.**, Caltabellotta, F.P., Loesser, K.B., and Baiser, B. (2024), Predicting time-at-depth weighted biodiversity patterns for sharks of the North Pacific. [Ecography e07249](https://doi.org/10.1111/ecog.07249).
 
 </section>
 
