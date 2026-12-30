@@ -1,8 +1,21 @@
 ---
-layout: page
+layout: base
 ---
 
-{{ content }}
+<main class="container-md home">
+<div class="home-intro">
+  <header class="home-profile">
+    {% if site.avatar %}
+    <img class="home-photo" src="{{ site.avatar | relative_url }}" alt="{{ page.title | strip_html }}" width="800" height="800">
+    {% endif %}
+    <h1>{{ page.title | strip_html }}</h1>
+    {% if page.subtitle %}<p class="home-subtitle">{{ page.subtitle | strip_html }}</p>{% endif %}
+    {% include social-networks-links.html %}
+  </header>
+  <div class="home-bio">
+    {{ content }}
+  </div>
+</div>
 
 {% assign posts = paginator.posts | default: site.posts %}
 
@@ -120,3 +133,5 @@ layout: page
   {% endif %}
 </ul>
 {% endif %}
+
+</main>

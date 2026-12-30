@@ -1,0 +1,274 @@
+/* Site-specific styling, loaded after beautifuljekyll.css.
+   Colours come from _config.yml. */
+
+:root {
+  --body-font: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --header-font: 'Source Serif 4', Georgia, serif;
+  --rule-col: #DCE3E7;
+  --muted-col: #5A6872;
+  --page-width: 1120px;
+}
+
+/* --- Base --- */
+
+body {
+  line-height: 1.65;
+}
+p {
+  line-height: inherit;
+  margin: 0 0 1.25rem;
+}
+h1, h2, h3, h4 {
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.container-md {
+  max-width: var(--page-width);
+}
+main a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:focus-visible {
+  outline: 2px solid var(--link-col);
+  outline-offset: 3px;
+}
+
+/* --- Navbar --- */
+
+.navbar-custom,
+.navbar-custom.top-nav-short {
+  font-family: var(--body-font);
+  padding: 0.375rem max(15px, calc((100% - var(--page-width)) / 2 + 15px));
+}
+.navbar-custom .navbar-brand {
+  font-family: var(--header-font);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.navbar-custom .navbar-nav .nav-item {
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.navbar-custom .navbar-nav .nav-link {
+  font-weight: 600;
+}
+.navbar-custom .nav-item.dropdown:hover,
+.navbar-custom .nav-item.dropdown.show {
+  background: transparent;
+}
+.dropdown-toggle::after {
+  border-width: 0.3em;
+}
+
+@media (min-width: 1200px) {
+  .navbar-custom .nav-item.dropdown .dropdown-menu {
+    text-align: left;
+    padding: 0.375rem 0;
+    border: 1px solid var(--rule-col);
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(34, 48, 58, 0.12);
+  }
+  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item,
+  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item:first-child {
+    border: 0;
+    padding: 0.5rem 1.125rem;
+  }
+  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item:hover,
+  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item:focus {
+    background-color: var(--footer-col);
+  }
+}
+
+/* --- Page titles --- */
+
+.intro-header {
+  margin: 6.5rem 0 2.5rem;
+}
+.intro-header .page-heading {
+  text-align: left;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule-col);
+}
+.intro-header .page-heading h1 {
+  font-size: clamp(2.125rem, 1.6rem + 2vw, 3rem);
+  margin: 0;
+}
+
+/* --- Research and service entries: text beside its figure --- */
+
+.page-content > h2 {
+  margin: 0 0 1.75rem;
+}
+.entry {
+  margin-bottom: 4rem;
+}
+.entry h2,
+.entry h4 {
+  margin: 0 0 1rem;
+}
+.page-content > h2,
+.entry h2 {
+  font-size: 1.75rem;
+}
+.entry h4 {
+  font-size: 1.375rem;
+}
+.entry > p {
+  max-width: 68ch;
+}
+.entry > :last-child {
+  margin-bottom: 0;
+}
+.figure {
+  display: block;
+  margin: 0;
+  max-width: 38rem;
+}
+.figure a {
+  display: block;
+}
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.figure-chart a {
+  padding: 1rem;
+  background: #FFF;
+  border: 1px solid var(--rule-col);
+  border-radius: 6px;
+}
+.figure-chart img {
+  border-radius: 0;
+}
+
+@media (min-width: 992px) {
+  .entry.has-figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 3.5rem;
+    align-items: start;
+  }
+  .entry.has-figure > h2,
+  .entry.has-figure > h4 {
+    grid-column: 1 / -1;
+  }
+  .entry.has-figure > p {
+    margin-bottom: 0;
+  }
+  .entry .figure {
+    margin-top: 0.4rem;
+  }
+}
+
+/* --- Teaching and publications: section name beside its list --- */
+
+.listing {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--rule-col);
+}
+.listing:last-of-type {
+  border-bottom: 0;
+  margin-bottom: 0;
+}
+.listing h2 {
+  font-size: 1.5rem;
+  margin: 0 0 1.25rem;
+}
+.listing h4 {
+  font-family: var(--body-font);
+  font-size: 1.1875rem;
+  margin: 0 0 0.125rem;
+}
+.listing p em {
+  color: var(--muted-col);
+}
+.listing ol {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+.listing li + li {
+  margin-top: 1rem;
+}
+.listing > :last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 992px) {
+  .listing {
+    display: grid;
+    grid-template-columns: 17rem minmax(0, 1fr);
+    column-gap: 3rem;
+  }
+  .listing > * {
+    grid-column: 2;
+  }
+  .listing > h2 {
+    grid-column: 1;
+    grid-row: 1 / span 20;
+  }
+}
+
+/* --- Home --- */
+
+.home {
+  padding-top: 6.5rem;
+}
+.home-profile h1 {
+  font-size: 2.25rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.home-photo {
+  display: block;
+  width: 100%;
+  max-width: 15rem;
+  height: auto;
+  border-radius: 6px;
+}
+.home-subtitle {
+  color: var(--muted-col);
+  line-height: 1.45;
+  text-wrap: balance;
+}
+.home-profile .footer-links {
+  text-align: left !important;
+  font-size: 1rem;
+  margin: 0 0 2rem -0.3rem; /* line the icons up with the text above */
+}
+.home-profile .footer-links .list-inline-item {
+  margin-right: 0.25rem;
+}
+.home-profile .footer-links .fa-inverse {
+  color: var(--page-col);
+}
+.home-bio > p {
+  max-width: 70ch;
+}
+
+@media (min-width: 992px) {
+  .home-intro {
+    display: grid;
+    grid-template-columns: 18rem minmax(0, 1fr);
+    column-gap: 4.5rem;
+    align-items: start;
+  }
+  .home-photo {
+    max-width: none;
+  }
+}
+
+/* --- Footer --- */
+
+footer {
+  margin-top: 4rem;
+  padding: 2.5rem 0;
+}
+footer .copyright {
+  font-family: var(--body-font);
+}
