@@ -13,7 +13,7 @@ title: Publications
 <section class="listing" markdown="1">
 
 ## Published Technical Reports
-1. Kinneen, M., Goodman, M., Sulc, A., Balstad, L., Diaz, R., Randrup, K., **Patrone, W.**, Spencer, L., Morell, A., Rovellini, A., Dedrick, A., Grunloh, N., Bargas, M., Hopkins, S., Gertseva, V., Oken, K., Taylor, I., Haltuch, M., & Hamel, O (2026) Stock Assessment Update: Status of Widow Rockfish (Sebastes entomelas) Along the U.S. West Coast in 2025. Pacific Fishery Management Council, Portland, Oregon.
+1. Kinneen, M., Goodman, M., Sulc, A., Balstad, L., Diaz, R., Randrup, K., **Patrone, W.**, Spencer, L., Morell, A., Rovellini, A., Dedrick, A., Grunloh, N., Bargas, M., Hopkins, S., Gertseva, V., Oken, K., Taylor, I., Haltuch, M., & Hamel, O (2026) Stock Assessment Update: Status of Widow Rockfish (Sebastes entomelas) Along the U.S. West Coast in 2025. Pacific Fishery Management Council, Portland, Oregon. [View the stock assessment report here](https://www.pcouncil.org/documents/status-of-widow-rockfish-stock-off-u-s-west-coast-in-2025/)
 
 </section>
 
